@@ -136,7 +136,7 @@ class _FindMyCarHomeState extends State<FindMyCarHome> with TickerProviderStateM
     }
 
     final googleMapsUrl = Uri.parse(
-      'https://www.google.com/maps/search/?api=1&query=${_savedLatitude},${_savedLongitude}',
+      'https://www.google.com/maps/search/?api=1&query=$_savedLatitude,$_savedLongitude',
     );
 
     try {
